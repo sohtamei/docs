@@ -16,7 +16,7 @@
 * [Quattro TKL](QuattroTKL.md) ver1.004
 
 * iOS & mouse & Non-JP  
-[usb2btp.220225_a1003_h1003_d0990_iosMouse.burn.zip](usb2btp.220225_a1003_h1003_d0990_iosMouse.burn.zip)  
+[usb2btp.261227_a100x_h1100_d0990.burn.zip](usb2btp.261227_a100x_h1100_d0990.burn.zip)  
 
 * [Capturing communication log](CapturingCommunicationLog.md)  
 
@@ -24,6 +24,7 @@
 
 |date|アプリ|PIC1|PIC2|memo|
 |---|---|---|---|---|
+|2026/12/17|1.00x|1.100|0.99|- 親指シフトが動作しない不具合修正。repDesc=255でwin10のときNG対策。
 |2022/08/24|1.00x|1.005|0.99|- ca=FFxxxxxx(vendor specific)のreport無効化(個別対応)|
 |2022/03/21|1.00x|1.004|0.99|- QuattroTKL対応-2つ目のマウスdesc削除処理の無効化(暫定、個別対応)|
 |2022/02/25|1.00x|1.003|0.99|- mouseがありgamepadがないとき最後に配置(暫定、個別対応)|
